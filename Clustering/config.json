@@ -1,0 +1,57 @@
+{
+  "_note": "All paths below are relative to project_root. project_root is relative to the folder that holds this config.json: '.' means the same folder as the notebook, '..' means one level up (use '..' if the notebook sits inside a sub-folder such as Clustering/).",
+  "project_root": ".",
+  "seed": 42,
+
+  "paths": {
+    "processed_data": "Processed_Data/processed_data.csv",
+    "embedding_file": "Processed_Data/embedding.npz",
+    "embedding_meta": "Processed_Data/embedding_meta.json",
+    "embedding_chunks_dir": "Processed_Data/embedding_chunks",
+    "cluster_dir": "Cluster_Data/intermediate",
+    "cluster_data": "Cluster_Data/cluster_data.csv",
+    "balanced": "Train-Test_Data/balanced_data.csv",
+    "train": "Train-Test_Data/train.csv",
+    "val": "Train-Test_Data/val.csv",
+    "test": "Train-Test_Data/test.csv",
+    "model_dir": "Model_Result/distilroberta_classifier"
+  },
+
+  "embedding": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "max_seq_length": 256,
+    "batch_size": 128,
+    "chunk": 5000
+  },
+
+  "clustering": {
+    "k_min": 2,
+    "k_max": 10,
+    "n_init": 10,
+    "chosen_k": 6,
+    "samples_per_cluster": 20,
+    "cluster_labels": {
+      "0": "Politics",
+      "1": "Health",
+      "2": "Market",
+      "3": "Energy",
+      "4": "Technology",
+      "5": "Education"
+    },
+    "drop_columns_in_output": ["category", "expected_category", "scraped_topic"]
+  },
+
+  "split": {
+    "train_fraction": 0.8
+  },
+
+  "classifier": {
+    "checkpoint": "distilroberta-base",
+    "max_length": 512,
+    "epochs": 6,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "quick_test_rows": null
+  }
+}

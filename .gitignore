@@ -1,7 +1,6 @@
 gemini_api_keys.txt
 output/
-Clustering/
-Cluster_Data/
+
 .venv/
 .venv/
 __pycache__/
@@ -9,3 +8,7 @@ __pycache__/
 
 scrapping/articles.jsonl
 scrapping/article_urls.csv
+Train-Test-Data/
+Cluster_Data/
+Model_Result/
+Processed_Data/
