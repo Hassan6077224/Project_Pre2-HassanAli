@@ -1,0 +1,29 @@
+{
+    "mode": "production",
+
+    "input_file": "summarization/input/balanced_articles.csv",
+
+    "test_output_file": "output/processed_data_test.csv",
+    "test_summary_file": "output/test_summary.json",
+
+    "production_output_file": "output/processed_data.csv",
+    "production_summary_file": "output/summary.json",
+
+    "log_file": "output/summarizer.log",
+
+    "gemini_model": "gemini-3.5-flash-lite",
+    "groq_model": "openai/gpt-oss-120b",
+
+    "gemini_workers": 2,
+    "groq_workers": 0,
+
+    "batch_size": 25,
+    "test_limit": 200,
+    "save_every": 100,
+
+    "max_retries": 5,
+    "initial_retry_delay": 2,
+    "max_retry_delay": 60,
+
+    "max_output_tokens": 8192
+}
