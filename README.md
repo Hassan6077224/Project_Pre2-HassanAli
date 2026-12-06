@@ -1,2 +1,3 @@
 # Project_Pre2-HassanAli
-This repository is created to upload the tasks related to Course Project at Limeox Capital
+This is scraper build to scrap the news articles from the website and evaluate their categories.
+# How to run this project safely ?
