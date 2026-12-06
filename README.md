@@ -31,4 +31,15 @@ Splits unprocessed articles into batches and distributes them round-robin across
 Prompts the LLMs to return strict JSON containing up-to-five-sentence summaries mapped to exact article URLs, using exponential backoff retries for failed or incomplete batches.
 # Checkpointing & Reporting:
 Appends completed rows to the output CSV in periodic checkpoints (SAVE_EVERY) and writes an atomic JSON run-summary report with throughput and failure metrics upon completion.
-# If we want to run this project using
+# Clustering 
+# This is also the One file task, so we just provide the summary of what we have done in this task.
+# Dense Embedding Generation:
+Mounts Google Drive, loads processed_data.csv (53,988 rows), and uses sentence-transformers/all-MiniLM-L6-v2 in chunked, resumable batches to generate normalized 384-dimensional embeddings for both title_clean and summary.
+# K-Means Clustering & Re-Labeling: 
+Concatenates title and summary vectors into 768-dimensional embeddings, runs KMeans (k=2 to 10), selects k=6, and maps the resulting clusters (0–5) to clean topic labels (Politics, Health, Market, Energy, Technology, Education) in a new final_category column.
+# Dataset Balancing & Splitting: 
+Undersamples each class to the minority class size (7,851 rows per category, totaling 47,106 balanced articles) and splits the dataset into 80% train (37,685), 10% validation (4,710), and 10% test (4,711) CSV files.
+# Fine-Tuning distilroberta-base:
+Combines article titles and summaries (Title: ... \nSummary: ...) and trains a sequence classification model for 6 epochs (lr=2e-5, batch_size=16), reaching 94.61% validation accuracy and saving the best checkpoint to Drive.
+# Evaluation & Error Analysis:
+Evaluates the saved model on the held-out test set (93.74% accuracy, 0.9372 weighted F1, 0.9943 weighted ROC-AUC), inspects confusion matrices and false positives/negatives (notably overlap between Technology and Education), and runs inference on 10 synthetic unseen articles.
