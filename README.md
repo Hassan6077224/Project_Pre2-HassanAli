@@ -246,6 +246,7 @@ The notebook works in four steps:
 > The category names were chosen by reading the sample titles of each cluster. If you change the data, the embedding model, `k` or the seed, the cluster numbers change. Read the samples again and update the dictionary before you use the labels.
 
 ### Stage 5: Classification (`Clustering & Model_training/model_training.ipynb`)
+##Trained Model is on this link "https://drive.google.com/drive/folders/1P7tuYF4dk2V5G8A71kRrHe6jbnShWQd3?usp=drive_link" Download, create the folder named"Model_Result" in the root folder and paste this best_model
 
 Trains a classifier that predicts the cluster category (`final_category`) from an article's title and summary.
 
