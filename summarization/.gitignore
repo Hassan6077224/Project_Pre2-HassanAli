@@ -1,7 +1,0 @@
-.venv/
-.env
-input/balanced_articles.csv
-input/articles_clean_with_domain.csv
-output/
-__pycache__/
-short.ipynb

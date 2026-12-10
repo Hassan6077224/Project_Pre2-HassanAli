@@ -1,0 +1,143 @@
+============================================================
+ CLUSTER 0 (articles: 7849) | most common reference value: Education (97%)
+============================================================
+- [Education] Hybrid Courses Are Best -- Campus Technology
+- [Education] How to help low-income students find a funded university place
+- [Education] Indiana U Ramps Up Next-Gen Wireless Across 2 Campuses -- Campus Technology
+- [Technology] Google: 500 U.S., European school districts use Chromebooks
+- [Education] Lectora Releases Talent Management Software -- Campus Technology
+- [Education] University of Maryland Global Campus Expands Coaching Program for First-Time College Students -- Campus Technology
+- [Education] SIIA To Release Educational Gaming Best Practices Guide -- Campus Technology
+- [Education] Moodle Gets Student Verification Capabilities -- Campus Technology
+- [Education] This Children’s Book Author and Future Teacher Wants to Help Ignite Joy in Learning
+- [Education] Help Me Lead! -- Campus Technology
+- [Education] From lecture theatre to living room: adapting teaching techniques to the online classroom
+- [Education] SANS Cyber Defense Initiative -- Campus Technology
+- [Education] Pearson Integrates PowerSchool With 100 Third Party Vendors
+- [Education] Wayne State Teaches Students How To Stay Safe in Campus Shootings -- Campus Technology
+- [Education] #EdSurge50: The 'Fifty States' Project Reaches Halfway Mark
+- [Education] UConn Launches Coding Boot Camp -- Campus Technology
+- [Education] John Jay School of Criminal Justice Deploys IP-Based Access Control System -- Campus Technology
+- [Education] ‘Talent’ Has Become the New Theme Uniting Education and Employment
+- [Education] Why Would Anyone Opt for Virtual Kindergarten?
+- [Education] The Air Gap: Isolating the Wireless Network To Secure Campus Data -- Campus Technology
+
+============================================================
+ CLUSTER 1 (articles: 11059) | most common reference value: Technology (71%)
+============================================================
+- [Technology] Facebook sweeps up e-commerce talent by acquiring Tagtile
+- [Health] At the origin of language structure
+- [Technology] Oracle's cloud launch: solid takeoff
+- [Technology] Don't hold your breath for Flash on iPhone
+- [Technology] Got an MMO addiction? Just /shout "LF Counselor!"
+- [Technology] The lickable, edible lollipop interface
+- [Energy] Fusion machines advance in Spain and New Zealand
+- [Technology] Police spectrum claims inaccurate: ACMA
+- [Technology] Forum Post of the Day: Twas the Night Before BC
+- [Technology] LG Optimus L3 II hands-on: Jelly Bean comes in a pebble (video)
+- [Technology] Getting past big data's 'known unknowns': Google marketing evangelist tells all
+- [Technology] Two Microsofts: Mulling an alternate reality
+- [Technology] Wakefield postman wins Cyber Security Challenge
+- [Technology] T-Mobile G1 US cupcake 1.5 update, nothing to see here
+- [Technology] The Morning After: Naughty Dog delays 'The Last of Us Part II'
+- [Technology] inSane planned as trilogy, but 'if the first game doesn't work, there won't be a trilogy,' Bilson says
+- [Technology] Cinemassively: The Hunt trailer
+- [Technology] Acer claims Aspire 5738DG as its first 3D laptop, we worry over the future of things
+- [Technology] IKEA's latest idea is an online design-a-room service
+- [Technology] The classic Tamagotchi toy is back
+
+============================================================
+ CLUSTER 2 (articles: 8316) | most common reference value: Market (91%)
+============================================================
+- [Market] Down 65% From Its All-Time High, Could This Beaten-Down Dividend King Stock Finally Turn the Corner in 2026?
+- [Market] SilverBow Resources - SBOW - Stock Price & News
+- [Market] Why AST SpaceMobile Stock Keeps Rocketing Higher
+- [Market] Popular (BPOP) Q2 2025 Earnings Call Transcript
+- [Market] 3 Things Investors Need to Know About TRX Gold Corporation in 2026
+- [Market] Ai Infrastructure Acquisition Corp. - AIIAU - Stock Price & News
+- [Market] Square's Earnings Underwhelmed, But Company Moves Could Leave It in Better Shape
+- [Market] Prediction Markets Thought the Clarity Act Was Going to Pass, But Got It Completely Wrong. Here's the Best Way to Use Pr
+- [Market] Will Microsoft Announce a Stock Split on Oct. 29?
+- [Market] If You'd Invested $10,000 in Walmart Stock 10 Years Ago, Here's How Much You'd Have Today
+- [Market] This Unofficial Dividend King Is a Great Stock for Income Investors
+- [Market] 3 Investing Lessons Courtesy of Ted Lasso
+- [Market] Is Ford Stock Finally a Buy?
+- [Market] 3 Top Dividend Stocks With Yields Above 10% Right Now
+- [Market] 2 Beaten-Down Cathie Wood Growth Stocks to Buy and Hold For 10 Years
+- [Market] Why ExxonMobil Stock Was a Mini-Gusher Today
+- [Market] SpaceX Stock Could Jump by 19%, According to Wall Street
+- [Market] 2 Unstoppable Stocks to Buy and Hold Forever
+- [Market] 2 Stock-Split Growth Stocks Down 32% and 81% That Billionaires Are Buying
+- [Market] This Buffett Stock Is Down 55% and About to Split: Time to Buy?
+
+============================================================
+ CLUSTER 3 (articles: 8689) | most common reference value: Politics (86%)
+============================================================
+- [Politics] Bipartisan groups urge Congress to boost election security grants
+- [Politics] FEC Rulings Coming
+- [Politics] Major League Baseball players just called Rob Manfred's bluff with new proposal ahead of lockout | Ian Miller
+- [Politics] Meet Pat Tiberi, the Latest Soon-to-Be-Ex-Congressman
+- [Politics] GOP Candidates Go Supply-Side
+- [Politics] One Moment in Time
+- [Politics] Things to Know About Alito
+- [Politics] Crisis Made Locally
+- [Politics] Christopher Bedford
+- [Market] What Does Bureaucratic Mean?
+- [Politics] Jessie James Decker shares 'secret sauce' behind family's food, faith, traditions
+- [Politics] Watch the Skies, Jonah
+- [Politics] Resources Request From Comey Disputed
+- [Politics] Urban Meyer says Arch Manning has 'gone backwards' as noise grows surrounding starting job security
+- [Market] Mallory Schlossberg
+- [Politics] Danielle Kurtzleben Profile and Activity
+- [Politics] ‘Less and Less Likely’
+- [Politics] Actor Doesn’t Cover it
+- [Politics] Meet The Troops
+- [Politics] Scott Peters Airs First Ad in California House Contest
+
+============================================================
+ CLUSTER 4 (articles: 9084) | most common reference value: Energy (90%)
+============================================================
+- [Energy] Rig Count Plummets, IPAA Frets
+- [Energy] After One Day Hibernation, Bears Awake Friday
+- [Health] Without Hot Rock, Much Of North America Would Be Underwater
+- [Energy] Texas Natural Gas, Oil Industry in FY2019 Generated $16B-Plus in Taxes and Royalties
+- [Energy] North Dakota NatGas Infrastructure Catching Up as Production Keeps Growing
+- [Energy] Reviving Natural Gas Market Evidenced in Attendees for GasMart 2004 in May
+- [Energy] First Commercially Available RNG Station in New York City Opens Doors to Medium-Heavy Duty Trucks
+- [Energy] Forget Selling; Mitchell Turns to Drilling
+- [Energy] Shoulder Season Realities Stalling Natural Gas Futures Rally
+- [Energy] House Proposal Would Put Energy Jurisdictions in One Committee
+- [Energy] Fitch Projects 'Modest' NGL Price Improvement Coming
+- [Energy] XRG Deepens US LNG Bet With Expanded Rio Grande Equity Deal
+- [Energy] Lopez Obrador's Energy Proposals, Cabinet Choices Leave Mexico Energy Industry Uncertain
+- [Energy] National Grid Launches Plan to Replace Fossil Fuel Gas Network with RNG, Hydrogen
+- [Energy] Nova Scotia's Offshore Natural Gas Reserves Drying Up
+- [Energy] Market Shrugs at Record Demand Outlook
+- [Energy] Antero Boosted 4Q Production, Added Hedges
+- [Energy] First Reserve Antes Up for Cobalt
+- [Energy] Prices Continue to Drop at Nearly All Points
+- [Energy] EIA Sees Spot Prices Slipping Below $1.80 in Spring, Summer
+
+============================================================
+ CLUSTER 5 (articles: 8991) | most common reference value: Health (81%)
+============================================================
+- [Health] Glucosamine for Back Pain?
+- [Health] New Blood Test Could Detect Lung Cancer In Its Earliest Stages
+- [Health] Hospitals Muzzle Doctors and Nurses on PPE, COVID-19 Cases
+- [Politics] Louvre turns away tourists as Paris braces for renewed violence following destructive riots
+- [Market] 9 Undeniable Signs to Refinance Your Student Loans Now
+- [Market] Are You Eligible for the $4,555 Max Social Security Benefit?
+- [Health] Dog walkers want their dogs to enjoy the chance to be 'dog-like' and free on walks
+- [Health] Sleep to protect your brain
+- [Health] Pair of studies illuminates COVID-19 pandemic origins
+- [Health] Barriers to implementing complementary medicine into MD residency
+- [Health] To Overcome Unconscious Bias, You Must Recognize That It’s Deeply Ingrained in Your Brain
+- [Politics] Your credit can look normal while someone steals your identity
+- [Energy] Fukushima a 'temporary blip' for UK support
+- [Health] Early Results Show Promise For Strep Vaccine
+- [Health] Nibbling prehistoric herbivore sheds new light on Triassic diversity
+- [Health] Synthetic nanoparticles achieve the complexity of protein molecules
+- [Health] Sending Home Patients Who Don't Understand Discharge Instructions
+- [Health] Physicians who interpret mammograms may benefit from additional training
+- [Health] Researchers discover how to control zinc in plants: Could help the world's malnourished
+- [Health] Serious Parenteral Medication Errors Common in Intensive Care Units

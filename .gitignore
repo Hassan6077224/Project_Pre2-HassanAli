@@ -1,14 +1,46 @@
-gemini_api_keys.txt
-output/
+# gemini_api_keys.txt
+# output/
 
-.venv/
+# .venv/
+# .venv/
+# __pycache__/
+# *.pyc
+
+# scrapping/articles.jsonl
+# scrapping/article_urls.csv
+# Train-Test-Data/
+# Cluster_Data/
+# Model_Result/
+# Processed_Data/
+# ---------- secrets (never commit) ----------
+.env
+gemini_api_keys.txt
+
+# ---------- Python / environments ----------
 .venv/
 __pycache__/
 *.pyc
 
-scrapping/articles.jsonl
-scrapping/article_urls.csv
-Train-Test-Data/
-Cluster_Data/
+# ---------- generated folders (matched at any depth: root, Preprocessing/, summarization/) ----------
+output/
+# Cluster_Data/
 Model_Result/
 Processed_Data/
+Train-Test-Data/train_split.csv
+Train-Test-Data/test_split.csv
+Train-Test-Data/val_split.csv
+
+
+# ---------- large data files ----------
+scrapping/articles.csv
+scrapping/articles_backup.csv
+scrapping/articles.jsonl
+scrapping/article_urls.csv
+scrapping/working_urls.csv
+Preprocessing/input/articles.csv
+summarization/input/balanced_articles.csv
+summarization/input/articles_clean_with_domain.csv
+
+
+# ---------- scratch notebook ----------
+summarization/short.ipynb
