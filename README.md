@@ -9,8 +9,8 @@ A pipeline that collects news articles from six topic areas (education, technolo
 | 1. Scraping | `scrapping/` | Finds news sitemaps, builds a list of article URLs, checks which ones work, and scrapes the articles |
 | 2. Cleaning | `Preprocessing/` | Removes bad rows and duplicates, cleans the text, authors and dates, and filters by length |
 | 3. Summarization | `summarization/` | Summarizes each article in at most 5 sentences using the Gemini and Groq APIs |
-| 4. Clustering | `Clustering/clustering.ipynb` | Embeds the articles, clusters them with K-Means, and labels the clusters |
-| 5. Classification | `Clustering/model_training.ipynb` | Trains and evaluates a classifier on the labeled articles |
+| 4. Clustering | `Clustering & Model_training/clustering.ipynb` | Embeds the articles, clusters them with K-Means, and labels the clusters |
+| 5. Classification | `Clustering & Model_training/model_training.ipynb` | Trains and evaluates a classifier on the labeled articles |
 
 ## Getting started
 
@@ -113,7 +113,7 @@ Project_Pre2-HassanAli/
 │   ├── summarizer.py
 │   └── config.json
 │
-├── Clustering/                 Stages 4 and 5: clustering and classification
+├── Clustering & Model_training/                 Stages 4 and 5: clustering and classification
 │   ├── clustering.ipynb
 │   └── model_training.ipynb
 │
@@ -213,7 +213,7 @@ Things to know:
 - The output is the input data plus a `summary` column. Summaries are appended to the output file in groups, and articles that already have a summary are skipped when you run the script again.
 - A run summary (counts, failed rows, timing) is written as a JSON file, and a log file records every step.
 
-### Stage 4: Clustering (`Clustering/clustering.ipynb`)
+### Stage 4: Clustering (`Clustering & Model_training/clustering.ipynb`)
 
 Groups the summarized articles into topic clusters and names the clusters. Read [Running the notebooks](#running-the-notebooks) below before you start.
 
@@ -245,7 +245,7 @@ The notebook works in four steps:
 
 > The category names were chosen by reading the sample titles of each cluster. If you change the data, the embedding model, `k` or the seed, the cluster numbers change. Read the samples again and update the dictionary before you use the labels.
 
-### Stage 5: Classification (`Clustering/model_training.ipynb`)
+### Stage 5: Classification (`Clustering & Model_training/model_training.ipynb`)
 
 Trains a classifier that predicts the cluster category (`final_category`) from an article's title and summary.
 
@@ -275,7 +275,7 @@ Trains a classifier that predicts the cluster category (`final_category`) from a
 
 ### Running the notebooks
 
-- Open the notebooks from the `Clustering/` folder and select the `.venv` environment as the kernel. Every path in them starts with `../` (for example `../Processed_Data`), so the notebooks must stay inside `Clustering/`. This is different from the scripts above, which you start from the project root.
+- Open the notebooks from the `Clustering & Model_training/` folder and select the `.venv` environment as the kernel. Every path in them starts with `../` (for example `../Processed_Data`), so the notebooks must stay inside `Clustering & Model_training/`. This is different from the scripts above, which you start from the project root.
 - Run the cells from top to bottom. Later cells use variables created by earlier ones (for example, the split cell defines `SPLIT_DIR` and the training cell defines `MODEL`). After restarting the kernel, run these setup cells again before the test cells.
 - The first run downloads the pretrained models (`all-MiniLM-L6-v2` and `distilroberta-base`) and the accuracy metric from the Hugging Face Hub, so you need an internet connection.
 - Embedding and training are slow on a CPU, and a GPU is strongly recommended. If you use Google Colab, upload the input files and change the paths at the top of the cells.
